@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Deja Vu - The Mirror</title>
+  <link rel="stylesheet" href="report.css" />
+</head>
+<body>
+  <div class="container">
+    <header class="hero">
+      <div class="hero-logo">🌀</div>
+      <h1>THE MIRROR</h1>
+      <p class="hero-sub">Everything your browsing history says about you, reflected back with minimal mercy. Analyzed entirely on your device.</p>
+    </header>
+
+    <div id="loading" class="loading">
+      <div class="loading-emoji">🪞</div>
+      <p>Polishing the mirror...</p>
+    </div>
+
+    <div id="content" class="hidden">
+      <section class="stats-row" id="stats-row"></section>
+
+      <section id="observations" class="obs-grid"></section>
+
+      <section class="chart-section">
+        <h2>WHEN YOU BROWSE</h2>
+        <p class="chart-sub" id="chart-sub"></p>
+        <div id="hour-chart" class="hour-chart"></div>
+        <div class="hour-labels">
+          <span>12am</span><span>6am</span><span>12pm</span><span>6pm</span><span>11pm</span>
+        </div>
+      </section>
+
+      <section class="domains-section">
+        <h2>YOUR TOP HAUNTS</h2>
+        <div id="top-domains"></div>
+      </section>
+
+      <footer class="footer">
+        <p>🔒 Deja Vu runs 100% locally. Your history never leaves your browser. No servers, no analytics, no judgment that isn't strictly self inflicted.</p>
+        <p class="coming-soon">Coming soon in Deja Vu Pro: full year insights, pattern alerts, and your Year in Browsing report.</p>
+      </footer>
+    </div>
+  </div>
+
+  <script type="module" src="report.js"></script>
+</body>
+</html>

@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Deja Vu</title>
+  <link rel="stylesheet" href="popup.css" />
+</head>
+<body>
+  <div id="app">
+    <header class="header">
+      <div class="logo">🌀</div>
+      <div>
+        <h1 class="title">DEJA VU</h1>
+        <p class="tagline">You've been here before.</p>
+      </div>
+    </header>
+
+    <!-- Loading state -->
+    <div id="state-loading" class="state hidden">
+      <div class="loading-emoji">🪞</div>
+      <p class="loading-text">Polishing the mirror...</p>
+    </div>
+
+    <!-- Empty / error state -->
+    <div id="state-empty" class="state hidden">
+      <div class="loading-emoji">🌫️</div>
+      <p class="loading-text">Not enough history to reflect on yet. Browse like nobody's watching. We'll be watching. Locally.</p>
+    </div>
+
+    <!-- Main state -->
+    <div id="state-result" class="state hidden">
+      <div id="this-page" class="this-page hidden">
+        <div class="this-page-label">📍 THIS PAGE</div>
+        <p id="this-page-text" class="this-page-text"></p>
+      </div>
+
+      <div id="observations"></div>
+
+      <div class="divider"></div>
+
+      <div class="footer">
+        <button id="report-btn" class="primary-btn">🪞 Open the full mirror</button>
+        <button id="refresh-btn" class="refresh-btn" title="Refresh">↻</button>
+      </div>
+      <p id="meta-line" class="meta-line"></p>
+    </div>
+  </div>
+
+  <script type="module" src="popup.js"></script>
+</body>
+</html>

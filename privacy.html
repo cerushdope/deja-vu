@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Deja Vu - Privacy Policy</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      background: #0e0d14;
+      color: #e8e8e8;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      font-size: 15px;
+      line-height: 1.7;
+      padding: 60px 24px;
+    }
+
+    .container { max-width: 680px; margin: 0 auto; }
+
+    .badge {
+      display: inline-block;
+      background: #1a1726;
+      border: 1px solid #2c2545;
+      border-radius: 20px;
+      padding: 4px 14px;
+      font-size: 12px;
+      color: #A78BFA;
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+      margin-bottom: 20px;
+    }
+
+    h1 {
+      font-size: 28px;
+      font-weight: 800;
+      color: #A78BFA;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      margin-bottom: 8px;
+    }
+
+    .subtitle { color: #666; font-size: 13px; margin-bottom: 48px; }
+
+    h2 {
+      font-size: 13px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: #A78BFA;
+      margin: 36px 0 12px;
+    }
+
+    p { color: #b0b0b0; margin-bottom: 12px; }
+
+    .highlight-box {
+      background: #1a1726;
+      border: 1px solid #2c2545;
+      border-left: 3px solid #A78BFA;
+      border-radius: 6px;
+      padding: 16px 20px;
+      margin: 24px 0;
+    }
+
+    .highlight-box p { margin: 0; color: #e8e8e8; font-size: 14px; }
+
+    ul { list-style: none; padding: 0; margin-bottom: 12px; }
+
+    ul li {
+      color: #b0b0b0;
+      padding: 4px 0 4px 20px;
+      position: relative;
+    }
+
+    ul li::before {
+      content: "-";
+      position: absolute;
+      left: 0;
+      color: #A78BFA;
+    }
+
+    .divider { height: 1px; background: #1e1b2c; margin: 40px 0; }
+
+    .footer { font-size: 12px; color: #444; margin-top: 48px; }
+
+    a { color: #A78BFA; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="badge">Privacy Policy</div>
+    <h1>Deja Vu</h1>
+    <p class="subtitle">Last updated: June 2026</p>
+
+    <div class="highlight-box">
+      <p>Deja Vu collects nothing, sends nothing, and stores nothing outside your own browser. Full stop.</p>
+    </div>
+
+    <h2>What data is accessed</h2>
+    <p>Deja Vu reads your Chrome browsing history from the last 90 days using the browser's built-in <code>chrome.history</code> API. This includes page URLs, titles, visit counts, and visit timestamps. When you open the popup, it may also read the URL of your currently active tab to show how many times you've visited that page.</p>
+
+    <h2>What happens to that data</h2>
+    <p>All processing happens entirely on your device, inside the extension. The history data is:</p>
+    <ul>
+      <li>Matched locally against static URL pattern tables (shopping sites, search engines, news sites, and so on)</li>
+      <li>Used to generate observations about your own browsing patterns</li>
+      <li>Stored temporarily in <code>chrome.storage.local</code> (your browser's local storage) as a cached result</li>
+      <li>Discarded and regenerated each time you click Refresh or after the cache expires</li>
+    </ul>
+
+    <h2>What data leaves your device</h2>
+    <p>None. Deja Vu makes zero network requests. There is no backend, no server, no analytics, no telemetry, and no remote API of any kind. Your browsing history never leaves your browser.</p>
+
+    <h2>Permissions used</h2>
+    <ul>
+      <li><strong>history</strong> - to read your last 90 days of visited URLs and generate observations about your own patterns</li>
+      <li><strong>storage</strong> - to cache the generated observations locally so the popup loads instantly on reopen</li>
+      <li><strong>activeTab</strong> - to read the URL of the tab you're on when you open the popup, so it can tell you how many times you've been there</li>
+    </ul>
+    <p>No host permissions (<code>&lt;all_urls&gt;</code>) are requested. The extension never injects scripts into web pages.</p>
+
+    <h2>Data retention</h2>
+    <p>The cached result stored in <code>chrome.storage.local</code> contains only the computed output (observation text and aggregate counts), not your raw history. It is overwritten on every refresh and can be cleared at any time by removing the extension.</p>
+
+    <h2>Third parties</h2>
+    <p>There are no third-party SDKs, trackers, or services included in this extension.</p>
+
+    <div class="divider"></div>
+
+    <h2>Contact</h2>
+    <p>Questions or concerns? Reach out at <a href="mailto:george.tsertsvadze97@gmail.com">george.tsertsvadze97@gmail.com</a></p>
+
+    <p class="footer">Deja Vu - You've Been Here Before</p>
+  </div>
+</body>
+</html>

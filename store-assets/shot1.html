@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html, body { width: 1280px; height: 800px; overflow: hidden; }
+  body {
+    background: linear-gradient(135deg, #13101e 0%, #0e0d14 55%, #171228 100%);
+    font-family: "Segoe UI", -apple-system, Roboto, sans-serif;
+    position: relative;
+    display: flex;
+    align-items: center;
+  }
+  .glow {
+    position: absolute;
+    width: 800px; height: 800px;
+    border-radius: 50%;
+    background: radial-gradient(circle, rgba(139,92,246,0.18) 0%, rgba(139,92,246,0) 62%);
+    top: -260px; right: -160px;
+  }
+  .left { position: relative; width: 47%; padding-left: 84px; }
+  .brand { display: flex; align-items: center; gap: 16px; margin-bottom: 30px; }
+  .brand-name {
+    font-size: 26px;
+    font-weight: 800;
+    letter-spacing: 0.16em;
+    color: #A78BFA;
+  }
+  h1 {
+    font-size: 54px;
+    font-weight: 800;
+    color: #f0edff;
+    line-height: 1.12;
+    margin-bottom: 22px;
+  }
+  h1 em {
+    font-style: normal;
+    background: linear-gradient(120deg, #d6c9ff, #8b5cf6);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+  }
+  .sub { font-size: 21px; color: #8d87a8; line-height: 1.6; max-width: 480px; }
+  .right { position: relative; width: 53%; display: flex; justify-content: center; }
+  .popup {
+    width: 420px;
+    background: #0e0d14;
+    border: 1px solid #2c2545;
+    border-radius: 16px;
+    padding: 20px 18px 18px;
+    box-shadow: 0 30px 80px rgba(0,0,0,0.6);
+    transform: scale(1.12);
+    transform-origin: center;
+  }
+  .header { display: flex; align-items: center; gap: 12px; margin-bottom: 16px; }
+  .logo { font-size: 32px; line-height: 1; }
+  .title { font-size: 16px; font-weight: 800; letter-spacing: 0.14em; color: #A78BFA; }
+  .tagline { font-size: 12px; color: #6f6a85; font-style: italic; }
+  .card {
+    background: #16141f;
+    border: 1px solid #262236;
+    border-radius: 10px;
+    padding: 13px 14px;
+    margin-bottom: 10px;
+    position: relative;
+  }
+  .card-head { display: flex; align-items: center; gap: 8px; margin-bottom: 6px; }
+  .card-emoji { font-size: 18px; line-height: 1; }
+  .card-title { font-size: 11px; font-weight: 800; letter-spacing: 0.1em; color: #A78BFA; }
+  .card-body { font-size: 13px; color: #c4c0d4; line-height: 1.6; }
+  .copy { position: absolute; top: 10px; right: 10px; font-size: 13px; opacity: 0.35; }
+  .btn-row { display: flex; gap: 8px; margin-top: 14px; }
+  .primary-btn {
+    flex: 1;
+    background: linear-gradient(135deg, #6d5bd0, #8B5CF6);
+    color: #fff;
+    font-size: 13px;
+    font-weight: 700;
+    padding: 10px 14px;
+    border-radius: 8px;
+    text-align: center;
+  }
+  .refresh {
+    width: 38px;
+    background: #1a1726;
+    border: 1px solid #2c2545;
+    color: #A78BFA;
+    border-radius: 8px;
+    display: flex; align-items: center; justify-content: center;
+    font-size: 15px;
+  }
+  .meta { margin-top: 10px; font-size: 11px; color: #45415c; text-align: center; }
+</style>
+</head>
+<body>
+  <div class="glow"></div>
+  <div class="left">
+    <div class="brand">
+      <svg width="44" height="44" viewBox="0 0 128 128" xmlns="http://www.w3.org/2000/svg">
+        <defs>
+          <linearGradient id="ring" x1="0" y1="0" x2="1" y2="1">
+            <stop offset="0" stop-color="#c4b5fd"/>
+            <stop offset="1" stop-color="#8b5cf6"/>
+          </linearGradient>
+        </defs>
+        <circle cx="64" cy="64" r="38" stroke="url(#ring)" stroke-width="8" fill="none"
+                stroke-linecap="round" stroke-dasharray="178 61" transform="rotate(-35 64 64)"/>
+        <circle cx="64" cy="64" r="24" stroke="url(#ring)" stroke-width="7" fill="none" opacity="0.55"
+                stroke-linecap="round" stroke-dasharray="112 39" transform="rotate(115 64 64)"/>
+        <circle cx="64" cy="64" r="11.5" stroke="url(#ring)" stroke-width="6" fill="none" opacity="0.32"
+                stroke-linecap="round" stroke-dasharray="51 21" transform="rotate(255 64 64)"/>
+        <circle cx="64" cy="64" r="4.5" fill="#d6c9ff"/>
+      </svg>
+      <span class="brand-name">DEJA VU</span>
+    </div>
+    <h1>Your history,<br><em>reflected back.</em></h1>
+    <p class="sub">Dry, funny, slightly too accurate observations about how you actually use the internet. People screenshot these.</p>
+  </div>
+  <div class="right">
+    <div class="popup">
+      <div class="header">
+        <span class="logo">🌀</span>
+        <div>
+          <div class="title">DEJA VU</div>
+          <div class="tagline">You've been here before.</div>
+        </div>
+      </div>
+      <div class="card">
+        <div class="card-head"><span class="card-emoji">🛒</span><span class="card-title">THE UNBOUGHT ITEM</span></div>
+        <p class="card-body">You've visited the exact same Amazon page 7 times over 3 months and never bought it. "Sony WH-1000XM5 Wireless Headphones". At this point you two are in a relationship. Just buy it.</p>
+        <span class="copy">📋</span>
+      </div>
+      <div class="card">
+        <div class="card-head"><span class="card-emoji">🔁</span><span class="card-title">SEARCH AMNESIA</span></div>
+        <p class="card-body">You've searched "how to exit vim" 4 times, roughly once every 3 weeks. The answer has not changed. Your memory of it, apparently, has.</p>
+        <span class="copy">📋</span>
+      </div>
+      <div class="card">
+        <div class="card-head"><span class="card-emoji">📰</span><span class="card-title">THE LOYAL READER</span></div>
+        <p class="card-body">You've read 340 pages on theverge.com in the last 90 days. You are one of their most loyal readers, and they have absolutely no idea you exist.</p>
+        <span class="copy">📋</span>
+      </div>
+      <div class="btn-row">
+        <div class="primary-btn">🪞 Open the full mirror</div>
+        <div class="refresh">↻</div>
+      </div>
+      <div class="meta">4,812 pages from the last 90 days, analyzed entirely on your device</div>
+    </div>
+  </div>
+</body>
+</html>

@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html, body { width: 1280px; height: 800px; overflow: hidden; }
+  body {
+    background: #0e0d14;
+    font-family: "Segoe UI", -apple-system, Roboto, sans-serif;
+    position: relative;
+  }
+  .glow {
+    position: absolute;
+    width: 900px; height: 900px;
+    border-radius: 50%;
+    background: radial-gradient(circle, rgba(139,92,246,0.13) 0%, rgba(139,92,246,0) 62%);
+    top: -380px; left: 190px;
+  }
+  .container { position: relative; max-width: 1020px; margin: 0 auto; padding: 48px 24px 0; }
+  .hero { text-align: center; margin-bottom: 30px; }
+  .hero-logo { font-size: 40px; margin-bottom: 6px; }
+  .hero h1 { font-size: 30px; font-weight: 800; letter-spacing: 0.18em; color: #A78BFA; margin-bottom: 6px; }
+  .hero-sub { color: #6f6a85; font-size: 13.5px; }
+  .stats-row { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; margin-bottom: 22px; }
+  .stat-box {
+    background: #16141f;
+    border: 1px solid #262236;
+    border-radius: 12px;
+    padding: 14px 16px;
+    text-align: center;
+  }
+  .stat-num { font-size: 24px; font-weight: 800; color: #A78BFA; line-height: 1.2; }
+  .stat-label { font-size: 10.5px; text-transform: uppercase; letter-spacing: 0.08em; color: #6f6a85; margin-top: 3px; }
+  .obs-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 14px; margin-bottom: 24px; }
+  .card {
+    background: linear-gradient(150deg, #181523, #131019);
+    border: 1px solid #262236;
+    border-radius: 14px;
+    padding: 16px 20px;
+  }
+  .card-head { display: flex; align-items: center; gap: 10px; margin-bottom: 8px; }
+  .card-emoji { font-size: 22px; line-height: 1; }
+  .card-title { font-size: 11.5px; font-weight: 800; letter-spacing: 0.12em; color: #A78BFA; }
+  .card-body { font-size: 13.5px; color: #c4c0d4; line-height: 1.6; }
+  h2 { font-size: 12px; font-weight: 800; letter-spacing: 0.14em; color: #A78BFA; margin-bottom: 4px; }
+  .chart-sub { font-size: 12.5px; color: #6f6a85; margin-bottom: 12px; }
+  .hour-chart { display: flex; align-items: flex-end; gap: 4px; height: 88px; }
+  .hour-bar { flex: 1; background: linear-gradient(to top, #6d5bd0, #8B5CF6); border-radius: 3px 3px 0 0; opacity: 0.85; }
+  .hour-bar.night { background: linear-gradient(to top, #3b3266, #574a99); }
+  .hour-labels { display: flex; justify-content: space-between; font-size: 10.5px; color: #45415c; margin-top: 5px; }
+</style>
+</head>
+<body>
+  <div class="glow"></div>
+  <div class="container">
+    <div class="hero">
+      <div class="hero-logo">🌀</div>
+      <h1>THE MIRROR</h1>
+      <p class="hero-sub">Everything your browsing history says about you, reflected back with minimal mercy.</p>
+    </div>
+    <div class="stats-row">
+      <div class="stat-box"><div class="stat-num">4,812</div><div class="stat-label">pages visited</div></div>
+      <div class="stat-box"><div class="stat-num">312</div><div class="stat-label">different sites</div></div>
+      <div class="stat-box"><div class="stat-num">90d</div><div class="stat-label">time window</div></div>
+      <div class="stat-box"><div class="stat-num">218</div><div class="stat-label">pages, busiest day</div></div>
+    </div>
+    <div class="obs-grid">
+      <div class="card">
+        <div class="card-head"><span class="card-emoji">✈️</span><span class="card-title">WINDOW SEAT, NO TICKET</span></div>
+        <p class="card-body">This is the 4th separate day you've spent looking at flights on Google Flights without booking any. The fare is not going to make the first move.</p>
+      </div>
+      <div class="card">
+        <div class="card-head"><span class="card-emoji">🌙</span><span class="card-title">THE NIGHT SHIFT</span></div>
+        <p class="card-body">19% of your browsing happens between midnight and 5am. Nothing on the internet improves after 2am. You have personally verified this 914 times.</p>
+      </div>
+      <div class="card">
+        <div class="card-head"><span class="card-emoji">👻</span><span class="card-title">THE GHOST</span></div>
+        <p class="card-body">Back in April you visited zillow.com 31 times in two weeks. Then never again. Whatever that was about, it's over now.</p>
+      </div>
+      <div class="card">
+        <div class="card-head"><span class="card-emoji">🐠</span><span class="card-title">THE GOLDFISH BOOKMARK</span></div>
+        <p class="card-body">You've opened the same Stack Overflow page 6 times. "Why is processing a sorted array faster?". Bookmarks were invented in 1993. No pressure.</p>
+      </div>
+    </div>
+    <h2>WHEN YOU BROWSE</h2>
+    <p class="chart-sub">19% of your browsing happens after midnight. The bars don't lie.</p>
+    <div class="hour-chart">
+      <div class="hour-bar night" style="height:42%"></div>
+      <div class="hour-bar night" style="height:34%"></div>
+      <div class="hour-bar night" style="height:26%"></div>
+      <div class="hour-bar night" style="height:14%"></div>
+      <div class="hour-bar night" style="height:6%"></div>
+      <div class="hour-bar night" style="height:4%"></div>
+      <div class="hour-bar" style="height:8%"></div>
+      <div class="hour-bar" style="height:18%"></div>
+      <div class="hour-bar" style="height:34%"></div>
+      <div class="hour-bar" style="height:52%"></div>
+      <div class="hour-bar" style="height:60%"></div>
+      <div class="hour-bar" style="height:64%"></div>
+      <div class="hour-bar" style="height:55%"></div>
+      <div class="hour-bar" style="height:58%"></div>
+      <div class="hour-bar" style="height:66%"></div>
+      <div class="hour-bar" style="height:72%"></div>
+      <div class="hour-bar" style="height:68%"></div>
+      <div class="hour-bar" style="height:62%"></div>
+      <div class="hour-bar" style="height:70%"></div>
+      <div class="hour-bar" style="height:84%"></div>
+      <div class="hour-bar" style="height:96%"></div>
+      <div class="hour-bar" style="height:100%"></div>
+      <div class="hour-bar" style="height:88%"></div>
+      <div class="hour-bar" style="height:64%"></div>
+    </div>
+    <div class="hour-labels">
+      <span>12am</span><span>6am</span><span>12pm</span><span>6pm</span><span>11pm</span>
+    </div>
+  </div>
+</body>
+</html>

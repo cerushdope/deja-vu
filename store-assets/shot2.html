@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html, body { width: 1280px; height: 800px; overflow: hidden; }
+  body {
+    background: linear-gradient(135deg, #13101e 0%, #0e0d14 55%, #171228 100%);
+    font-family: "Segoe UI", -apple-system, Roboto, sans-serif;
+    position: relative;
+  }
+  .caption {
+    position: absolute;
+    top: 64px; left: 0; right: 0;
+    text-align: center;
+  }
+  .caption h1 { font-size: 40px; font-weight: 800; color: #f0edff; margin-bottom: 10px; }
+  .caption h1 em {
+    font-style: normal;
+    background: linear-gradient(120deg, #d6c9ff, #8b5cf6);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+  }
+  .caption p { font-size: 19px; color: #8d87a8; }
+  .browser {
+    position: absolute;
+    left: 110px; top: 218px;
+    width: 880px; height: 540px;
+    background: #1d1b26;
+    border: 1px solid #2c2a3a;
+    border-radius: 14px 14px 0 0;
+    box-shadow: 0 30px 80px rgba(0,0,0,0.55);
+    overflow: hidden;
+  }
+  .chrome-bar {
+    height: 44px;
+    background: #25222f;
+    display: flex; align-items: center;
+    padding: 0 16px; gap: 10px;
+  }
+  .dot { width: 11px; height: 11px; border-radius: 50%; }
+  .url-bar {
+    flex: 1;
+    height: 28px;
+    margin-left: 10px;
+    background: #16141f;
+    border-radius: 14px;
+    display: flex; align-items: center;
+    padding: 0 14px;
+    font-size: 12.5px; color: #9a93b8;
+  }
+  .page { padding: 30px 34px; }
+  .page-row { display: flex; gap: 28px; }
+  .img-block {
+    width: 300px; height: 300px;
+    background: #2a2735;
+    border-radius: 10px;
+    display: flex; align-items: center; justify-content: center;
+    font-size: 64px;
+  }
+  .line { background: #2a2735; border-radius: 5px; height: 16px; margin-bottom: 12px; }
+  .price { width: 130px; height: 30px; background: #353044; border-radius: 6px; margin: 18px 0; }
+  .buy-btn {
+    width: 200px; height: 44px;
+    background: #45405c;
+    border-radius: 22px;
+    display: flex; align-items: center; justify-content: center;
+    color: #b9b2d6; font-size: 14px; font-weight: 600;
+  }
+  .popup {
+    position: absolute;
+    right: 78px; top: 188px;
+    width: 410px;
+    background: #0e0d14;
+    border: 1px solid #2c2545;
+    border-radius: 16px;
+    padding: 20px 18px 18px;
+    box-shadow: 0 30px 80px rgba(0,0,0,0.7);
+  }
+  .header { display: flex; align-items: center; gap: 12px; margin-bottom: 16px; }
+  .logo { font-size: 32px; line-height: 1; }
+  .title { font-size: 16px; font-weight: 800; letter-spacing: 0.14em; color: #A78BFA; }
+  .tagline { font-size: 12px; color: #6f6a85; font-style: italic; }
+  .this-page {
+    background: linear-gradient(135deg, #1b1730, #161325);
+    border: 1px solid #3b2f6b;
+    border-radius: 10px;
+    padding: 13px 14px;
+    margin-bottom: 12px;
+  }
+  .this-page-label { font-size: 10px; font-weight: 700; letter-spacing: 0.12em; color: #A78BFA; margin-bottom: 5px; }
+  .this-page-text { font-size: 14px; color: #e2dcf7; line-height: 1.55; }
+  .card {
+    background: #16141f;
+    border: 1px solid #262236;
+    border-radius: 10px;
+    padding: 13px 14px;
+    margin-bottom: 10px;
+  }
+  .card-head { display: flex; align-items: center; gap: 8px; margin-bottom: 6px; }
+  .card-emoji { font-size: 18px; line-height: 1; }
+  .card-title { font-size: 11px; font-weight: 800; letter-spacing: 0.1em; color: #A78BFA; }
+  .card-body { font-size: 13px; color: #c4c0d4; line-height: 1.6; }
+</style>
+</head>
+<body>
+  <div class="caption">
+    <h1>It knows <em>you've been here before.</em></h1>
+    <p>Open the popup on any page and get the receipts.</p>
+  </div>
+  <div class="browser">
+    <div class="chrome-bar">
+      <span class="dot" style="background:#ff5f57"></span>
+      <span class="dot" style="background:#febc2e"></span>
+      <span class="dot" style="background:#28c840"></span>
+      <div class="url-bar">🔒 amazon.com/dp/B0EXAMPLE123 - Wireless Noise Canceling Headphones</div>
+    </div>
+    <div class="page">
+      <div class="page-row">
+        <div class="img-block">🎧</div>
+        <div style="flex:1">
+          <div class="line" style="width:88%"></div>
+          <div class="line" style="width:64%"></div>
+          <div class="line" style="width:74%; opacity:.6"></div>
+          <div class="price"></div>
+          <div class="line" style="width:90%; opacity:.45"></div>
+          <div class="line" style="width:82%; opacity:.45"></div>
+          <div class="line" style="width:86%; opacity:.45"></div>
+          <div class="buy-btn">Add to Cart</div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="popup">
+    <div class="header">
+      <span class="logo">🌀</span>
+      <div>
+        <div class="title">DEJA VU</div>
+        <div class="tagline">You've been here before.</div>
+      </div>
+    </div>
+    <div class="this-page">
+      <div class="this-page-label">📍 THIS PAGE</div>
+      <p class="this-page-text">You've been here 7 times. First visit: Mar 3, 2026. At this point, you live here.</p>
+    </div>
+    <div class="card">
+      <div class="card-head"><span class="card-emoji">🛒</span><span class="card-title">THE UNBOUGHT ITEM</span></div>
+      <p class="card-body">You've visited the exact same Amazon page 7 times over 3 months and never bought it. At this point you two are in a relationship. Just buy it.</p>
+    </div>
+    <div class="card">
+      <div class="card-head"><span class="card-emoji">🕳️</span><span class="card-title">THE DAILY PILGRIMAGE</span></div>
+      <p class="card-body">214 different Reddit pages in 90 days. That's about 2 a day, every day. It has never once made you feel better. See you there tomorrow.</p>
+    </div>
+  </div>
+</body>
+</html>
